@@ -1,0 +1,34 @@
+{
+  "employees": [
+    {
+      "id": "2",
+      "username": "Manu ",
+      "email": "manuvarma3@gmail.com",
+      "status": "Inactive"
+    },
+    {
+      "id": "3",
+      "username": "Devika Nair",
+      "email": "devika1@gmail.com",
+      "status": "Active"
+    },
+    {
+      "id": "4",
+      "username": "Anumol",
+      "email": "anu41@gmail.com",
+      "status": "Active"
+    },
+    {
+      "id": "5",
+      "username": "manju",
+      "email": "manju44@gmail.com",
+      "status": "Active"
+    },
+    {
+      "id": "1",
+      "username": "nila",
+      "email": "nila44@gmail.com",
+      "status": "Active"
+    }
+  ]
+}
